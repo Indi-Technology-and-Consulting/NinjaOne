@@ -440,6 +440,8 @@ test-markdown-direct
 HelpGeneration
 schema-test-clean-build.txt
 
-# Allow tracked documentation in docs/agents/
+# Allow tracked documentation in docs/agents/ (parent docs/ rule above excludes generated PowerShell help)
+!docs/
+docs/*
 !docs/agents/
 !docs/agents/**
