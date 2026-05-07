@@ -439,3 +439,7 @@ docs
 test-markdown-direct
 HelpGeneration
 schema-test-clean-build.txt
+
+# Allow tracked documentation in docs/agents/
+!docs/agents/
+!docs/agents/**
